@@ -1,0 +1,91 @@
+{
+  "mode": "exhaustive",
+  "target": "solution",
+  "node": "v22.22.3",
+  "pass": true,
+  "firstDiff": null,
+  "expected": null,
+  "actual": null,
+  "actions": 1520,
+  "frames": 1520,
+  "cases": {
+    "all": {
+      "expected": {
+        "phase": "fail",
+        "level": 3,
+        "board": "916/835/472",
+        "steps": 3,
+        "rows": [
+          16,
+          16,
+          13
+        ],
+        "columns": [
+          21,
+          11,
+          13
+        ],
+        "selected": "",
+        "hint": "",
+        "focus": "",
+        "sound": true,
+        "title": "步数用尽"
+      },
+      "actual": {
+        "level": 3,
+        "board": "916/835/472",
+        "steps": 3,
+        "selected": "",
+        "phase": "fail",
+        "rows": [
+          16,
+          16,
+          13
+        ],
+        "columns": [
+          21,
+          11,
+          13
+        ],
+        "hint": "",
+        "frame": 1519,
+        "focus": "",
+        "sound": true,
+        "title": "步数用尽",
+        "display": {
+          "visible": true,
+          "steps": "步数 3 / 3",
+          "rows": [
+            "16",
+            "16",
+            "13"
+          ],
+          "columns": [
+            "21",
+            "11",
+            "13"
+          ]
+        }
+      },
+      "through": 1519,
+      "ok": true
+    }
+  },
+  "arithmetic": {
+    "equal": true,
+    "unequal": false
+  },
+  "oracle": {
+    "count": 216,
+    "winning": [
+      "AD-DE-EH",
+      "AD-GH-DG"
+    ]
+  },
+  "chromium": "160.0.8195.19",
+  "wins": [
+    "AD-DE-EH",
+    "AD-GH-DG"
+  ],
+  "routes": 216
+}

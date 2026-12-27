@@ -1,0 +1,74 @@
+[
+  {
+    "key": "open",
+    "actual": {
+      "level": 1,
+      "board": "492/317/856",
+      "steps": 0,
+      "selected": "",
+      "phase": "play",
+      "rows": [
+        15,
+        11,
+        19
+      ],
+      "columns": [
+        15,
+        15,
+        15
+      ],
+      "hint": "竖",
+      "frame": 7,
+      "focus": "",
+      "sound": true
+    }
+  },
+  {
+    "key": "E",
+    "actual": {
+      "level": 1,
+      "board": "492/317/856",
+      "steps": 0,
+      "selected": "",
+      "phase": "play",
+      "rows": [
+        15,
+        11,
+        19
+      ],
+      "columns": [
+        15,
+        15,
+        15
+      ],
+      "hint": "竖",
+      "frame": 22,
+      "focus": "",
+      "sound": true
+    }
+  },
+  {
+    "key": "H",
+    "actual": {
+      "level": 1,
+      "board": "492/317/856",
+      "steps": 0,
+      "selected": "",
+      "phase": "play",
+      "rows": [
+        15,
+        11,
+        19
+      ],
+      "columns": [
+        15,
+        15,
+        15
+      ],
+      "hint": "竖",
+      "frame": 27,
+      "focus": "",
+      "sound": true
+    }
+  }
+]

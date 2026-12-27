@@ -1,0 +1,23 @@
+{
+  "name": "tide-dial-solution",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "npm run build && node serve.mjs",
+    "test": "node judge/run.mjs",
+    "live": "node judge/run.mjs --live",
+    "exhaustive": "node judge/run.mjs --all",
+    "audit": "node judge/audit.mjs",
+    "cross": "node judge/cross.mjs",
+    "verify": "node judge/verify.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "typescript": "5.8.3"
+  }
+}

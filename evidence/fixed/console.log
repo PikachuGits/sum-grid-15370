@@ -1,0 +1,17 @@
+
+> tide-dial-solution@1.0.0 test
+> node judge/run.mjs
+
+REPORT reports/fixed-2026-12-27T01-51-02-166Z-16056
+T1 PASS 492/357/816 rows=15/15/15 steps=1 clear f=2
+T2 PASS 816/357/492 rows=15/15/15 steps=2 clear f=35
+T3 PASS 816/357/492 rows=15/15/15 steps=3 win f=84
+T4 PASS 816/537/942 rows=15/15/15 steps=3 win f=84
+T5 PASS 816/497/352 rows=15/20/10 steps=3 fail f=84
+T6 PASS 916/837/452 rows=16/18/11 steps=0 play f=58
+T7 PASS 916/837/452 rows=16/18/11 steps=0 play f=70
+reverse PASS 816/537/942 rows=15/15/15 steps=3 win f=84
+replay PASS 816/357/492 rows=15/15/15 steps=3 win f=84
+edges PASS 916/837/452 rows=16/18/11 steps=0 play f=185
+keys PASS keyboard-only journey
+PASS actions=190 observations=988 firstDiff=null

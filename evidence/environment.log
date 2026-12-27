@@ -1,0 +1,56 @@
+$ node -v && npm -v
+v22.22.3
+10.9.8
+[starter] npm ci && npm run build
+
+added 1 package in 231ms
+
+> tide-dial-starter@1.0.0 build
+> tsc -p tsconfig.json
+
+[solution] npm ci && npm run build
+
+added 3 packages in 283ms
+
+> tide-dial-solution@1.0.0 build
+> tsc -p tsconfig.json
+
+$ npx playwright install chromium
+$ PORT=0 npm run dev (per project)
+Chromium 160.0.8195.19 Node v22.22.3 darwin arm64
+
+> tide-dial-starter@1.0.0 dev
+> npm run build && node serve.mjs
+
+
+> tide-dial-starter@1.0.0 build
+> tsc -p tsconfig.json
+
+方格密码盘 http://127.0.0.1:55192/
+{"dir":"starter","width":1280,"height":800,"deviceScaleFactor":1,"http":200,"input":"EH","before":{"level":1,"board":"492/317/856","steps":0,"selected":"","phase":"play","rows":[15,11,19],"columns":[15,15,15],"hint":"竖","frame":3,"focus":"","sound":true},"after":{"level":1,"board":"492/317/856","steps":0,"selected":"","phase":"play","rows":[15,11,19],"columns":[15,15,15],"hint":"竖","frame":29,"focus":"","sound":true}}
+{"dir":"starter","width":1440,"height":900,"deviceScaleFactor":2,"http":200,"input":"EH","before":{"level":1,"board":"492/317/856","steps":0,"selected":"","phase":"play","rows":[15,11,19],"columns":[15,15,15],"hint":"竖","frame":6,"focus":"","sound":true},"after":{"level":1,"board":"492/317/856","steps":0,"selected":"","phase":"play","rows":[15,11,19],"columns":[15,15,15],"hint":"竖","frame":24,"focus":"","sound":true}}
+{"dir":"starter","width":1000,"height":700,"deviceScaleFactor":1,"http":200,"input":"EH","before":{"level":1,"board":"492/317/856","steps":0,"selected":"","phase":"play","rows":[15,11,19],"columns":[15,15,15],"hint":"竖","frame":2,"focus":"","sound":true},"after":{"level":1,"board":"492/317/856","steps":0,"selected":"","phase":"play","rows":[15,11,19],"columns":[15,15,15],"hint":"竖","frame":21,"focus":"","sound":true}}
+
+> tide-dial-solution@1.0.0 dev
+> npm run build && node serve.mjs
+
+
+> tide-dial-solution@1.0.0 build
+> tsc -p tsconfig.json
+
+方格密码盘 http://127.0.0.1:55202/
+{"dir":"solution","width":1280,"height":800,"deviceScaleFactor":1,"http":200,"input":"EH","before":{"level":1,"board":"492/317/856","steps":0,"selected":"","phase":"play","rows":[15,11,19],"columns":[15,15,15],"hint":"竖","frame":4,"focus":"","sound":true},"after":{"level":1,"board":"492/357/816","steps":1,"selected":"","phase":"clear","rows":[15,15,15],"columns":[15,15,15],"hint":"","frame":22,"focus":"","sound":true}}
+button hit tests PASS next -> pause -> restart
+{"dir":"solution","width":1440,"height":900,"deviceScaleFactor":2,"http":200,"input":"EH","before":{"level":1,"board":"492/317/856","steps":0,"selected":"","phase":"play","rows":[15,11,19],"columns":[15,15,15],"hint":"竖","frame":6,"focus":"","sound":true},"after":{"level":1,"board":"492/357/816","steps":1,"selected":"","phase":"clear","rows":[15,15,15],"columns":[15,15,15],"hint":"","frame":24,"focus":"","sound":true}}
+button hit tests PASS next -> pause -> restart
+{"dir":"solution","width":1000,"height":700,"deviceScaleFactor":1,"http":200,"input":"EH","before":{"level":1,"board":"492/317/856","steps":0,"selected":"","phase":"play","rows":[15,11,19],"columns":[15,15,15],"hint":"竖","frame":3,"focus":"","sound":true},"after":{"level":1,"board":"492/357/816","steps":1,"selected":"","phase":"clear","rows":[15,15,15],"columns":[15,15,15],"hint":"","frame":21,"focus":"","sound":true}}
+button hit tests PASS next -> pause -> restart
+
+> tide-dial-solution@1.0.0 audit
+> node judge/audit.mjs
+
+starter direct typescript 5.8.3 Apache-2.0
+solution direct typescript 5.8.3 Apache-2.0
+solution direct playwright 1.66.0 Apache-2.0
+solution indirect playwright-core 1.66.0 Apache-2.0
+PASS two locks, 3 unique tools, 14 identical license/notice files

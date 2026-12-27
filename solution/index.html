@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方格密码盘 · 潮汐航线</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#051820;overflow:hidden}
+main{position:fixed;inset:0;display:grid;place-items:center}
+canvas{width:min(100vw,160vh);height:auto;display:block;touch-action:none;user-select:none;-webkit-user-select:none;outline:none}
+#readout{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+</style>
+<main>
+<canvas width="1280" height="800" id="dial" tabindex="0" aria-label="方格密码盘。按横竖顺序交换相邻两格，使每行之和为十五。方向键移动，空格选格，回车下一关，R 重开，Esc 暂停。"></canvas>
+<output aria-live="polite" id="readout"></output>
+</main>
+<script src="./build/game.js"></script>
+</html>

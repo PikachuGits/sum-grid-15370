@@ -1,0 +1,697 @@
+{
+  "mode": "fixed",
+  "target": "answer",
+  "node": "v22.22.3",
+  "pass": true,
+  "firstDiff": null,
+  "expected": null,
+  "actual": null,
+  "actions": 190,
+  "frames": 988,
+  "cases": {
+    "T1": {
+      "expected": {
+        "phase": "clear",
+        "level": 1,
+        "board": "492/357/816",
+        "steps": 1,
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "selected": "",
+        "hint": "",
+        "focus": "",
+        "sound": true,
+        "title": "本关通过"
+      },
+      "actual": {
+        "level": 1,
+        "board": "492/357/816",
+        "steps": 1,
+        "selected": "",
+        "phase": "clear",
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "hint": "",
+        "frame": 2,
+        "focus": "",
+        "sound": true,
+        "title": "本关通过",
+        "display": {
+          "visible": true,
+          "steps": "步数 1 / 1",
+          "rows": [
+            "15",
+            "15",
+            "15"
+          ],
+          "columns": [
+            "15",
+            "15",
+            "15"
+          ]
+        }
+      },
+      "through": 16,
+      "ok": true
+    },
+    "T2": {
+      "expected": {
+        "phase": "clear",
+        "level": 2,
+        "board": "816/357/492",
+        "steps": 2,
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "selected": "",
+        "hint": "",
+        "focus": "",
+        "sound": true,
+        "title": "本关通过"
+      },
+      "actual": {
+        "level": 2,
+        "board": "816/357/492",
+        "steps": 2,
+        "selected": "",
+        "phase": "clear",
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "hint": "",
+        "frame": 35,
+        "focus": "",
+        "sound": true,
+        "title": "本关通过",
+        "display": {
+          "visible": true,
+          "steps": "步数 2 / 2",
+          "rows": [
+            "15",
+            "15",
+            "15"
+          ],
+          "columns": [
+            "15",
+            "15",
+            "15"
+          ]
+        }
+      },
+      "through": 49,
+      "ok": true
+    },
+    "T3": {
+      "expected": {
+        "phase": "win",
+        "level": 3,
+        "board": "816/357/492",
+        "steps": 3,
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "selected": "",
+        "hint": "",
+        "focus": "",
+        "sound": true,
+        "title": "三关全胜"
+      },
+      "actual": {
+        "level": 3,
+        "board": "816/357/492",
+        "steps": 3,
+        "selected": "",
+        "phase": "win",
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "hint": "",
+        "frame": 84,
+        "focus": "",
+        "sound": true,
+        "title": "三关全胜",
+        "display": {
+          "visible": true,
+          "steps": "步数 3 / 3",
+          "rows": [
+            "15",
+            "15",
+            "15"
+          ],
+          "columns": [
+            "15",
+            "15",
+            "15"
+          ]
+        }
+      },
+      "through": 98,
+      "ok": true
+    },
+    "T4": {
+      "expected": {
+        "phase": "win",
+        "level": 3,
+        "board": "816/537/942",
+        "steps": 3,
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          22,
+          8,
+          15
+        ],
+        "selected": "",
+        "hint": "",
+        "focus": "",
+        "sound": true,
+        "title": "三关全胜"
+      },
+      "actual": {
+        "level": 3,
+        "board": "816/537/942",
+        "steps": 3,
+        "selected": "",
+        "phase": "win",
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          22,
+          8,
+          15
+        ],
+        "hint": "",
+        "frame": 84,
+        "focus": "",
+        "sound": true,
+        "title": "三关全胜",
+        "display": {
+          "visible": true,
+          "steps": "步数 3 / 3",
+          "rows": [
+            "15",
+            "15",
+            "15"
+          ],
+          "columns": [
+            "22",
+            "8",
+            "15"
+          ]
+        }
+      },
+      "through": 98,
+      "ok": true
+    },
+    "T5": {
+      "expected": {
+        "phase": "fail",
+        "level": 3,
+        "board": "816/497/352",
+        "steps": 3,
+        "rows": [
+          15,
+          20,
+          10
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "selected": "",
+        "hint": "",
+        "focus": "",
+        "sound": true,
+        "title": "步数用尽"
+      },
+      "actual": {
+        "level": 3,
+        "board": "816/497/352",
+        "steps": 3,
+        "selected": "",
+        "phase": "fail",
+        "rows": [
+          15,
+          20,
+          10
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "hint": "",
+        "frame": 84,
+        "focus": "",
+        "sound": true,
+        "title": "步数用尽",
+        "display": {
+          "visible": true,
+          "steps": "步数 3 / 3",
+          "rows": [
+            "15",
+            "20",
+            "10"
+          ],
+          "columns": [
+            "15",
+            "15",
+            "15"
+          ]
+        }
+      },
+      "through": 98,
+      "ok": true
+    },
+    "T6": {
+      "expected": {
+        "phase": "play",
+        "level": 3,
+        "board": "916/837/452",
+        "steps": 0,
+        "rows": [
+          16,
+          18,
+          11
+        ],
+        "columns": [
+          21,
+          9,
+          15
+        ],
+        "selected": "",
+        "hint": "竖",
+        "focus": "",
+        "sound": true,
+        "title": "竖向交换"
+      },
+      "actual": {
+        "level": 3,
+        "board": "916/837/452",
+        "steps": 0,
+        "selected": "",
+        "phase": "play",
+        "rows": [
+          16,
+          18,
+          11
+        ],
+        "columns": [
+          21,
+          9,
+          15
+        ],
+        "hint": "竖",
+        "frame": 58,
+        "focus": "",
+        "sound": true,
+        "title": "竖向交换",
+        "display": {
+          "visible": true,
+          "steps": "步数 0 / 3",
+          "rows": [
+            "16",
+            "18",
+            "11"
+          ],
+          "columns": [
+            "21",
+            "9",
+            "15"
+          ]
+        }
+      },
+      "through": 58,
+      "ok": true
+    },
+    "T7": {
+      "expected": {
+        "phase": "play",
+        "level": 3,
+        "board": "916/837/452",
+        "steps": 0,
+        "rows": [
+          16,
+          18,
+          11
+        ],
+        "columns": [
+          21,
+          9,
+          15
+        ],
+        "selected": "",
+        "hint": "竖",
+        "focus": "",
+        "sound": true,
+        "title": "竖向交换"
+      },
+      "actual": {
+        "level": 3,
+        "board": "916/837/452",
+        "steps": 0,
+        "selected": "",
+        "phase": "play",
+        "rows": [
+          16,
+          18,
+          11
+        ],
+        "columns": [
+          21,
+          9,
+          15
+        ],
+        "hint": "竖",
+        "frame": 70,
+        "focus": "",
+        "sound": true,
+        "title": "竖向交换",
+        "display": {
+          "visible": true,
+          "steps": "步数 0 / 3",
+          "rows": [
+            "16",
+            "18",
+            "11"
+          ],
+          "columns": [
+            "21",
+            "9",
+            "15"
+          ]
+        }
+      },
+      "through": 70,
+      "ok": true
+    },
+    "reverse": {
+      "expected": {
+        "phase": "win",
+        "level": 3,
+        "board": "816/537/942",
+        "steps": 3,
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          22,
+          8,
+          15
+        ],
+        "selected": "",
+        "hint": "",
+        "focus": "",
+        "sound": true,
+        "title": "三关全胜"
+      },
+      "actual": {
+        "level": 3,
+        "board": "816/537/942",
+        "steps": 3,
+        "selected": "",
+        "phase": "win",
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          22,
+          8,
+          15
+        ],
+        "hint": "",
+        "frame": 84,
+        "focus": "",
+        "sound": true,
+        "title": "三关全胜",
+        "display": {
+          "visible": true,
+          "steps": "步数 3 / 3",
+          "rows": [
+            "15",
+            "15",
+            "15"
+          ],
+          "columns": [
+            "22",
+            "8",
+            "15"
+          ]
+        }
+      },
+      "through": 98,
+      "ok": true
+    },
+    "replay": {
+      "expected": {
+        "phase": "win",
+        "level": 3,
+        "board": "816/357/492",
+        "steps": 3,
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "selected": "",
+        "hint": "",
+        "focus": "",
+        "sound": true,
+        "title": "三关全胜"
+      },
+      "actual": {
+        "level": 3,
+        "board": "816/357/492",
+        "steps": 3,
+        "selected": "",
+        "phase": "win",
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "hint": "",
+        "frame": 84,
+        "focus": "",
+        "sound": true,
+        "title": "三关全胜",
+        "display": {
+          "visible": true,
+          "steps": "步数 3 / 3",
+          "rows": [
+            "15",
+            "15",
+            "15"
+          ],
+          "columns": [
+            "15",
+            "15",
+            "15"
+          ]
+        }
+      },
+      "through": 98,
+      "ok": true
+    },
+    "edges": {
+      "expected": {
+        "phase": "play",
+        "level": 3,
+        "board": "916/837/452",
+        "steps": 0,
+        "rows": [
+          16,
+          18,
+          11
+        ],
+        "columns": [
+          21,
+          9,
+          15
+        ],
+        "selected": "",
+        "hint": "竖",
+        "focus": "",
+        "sound": true,
+        "title": "竖向交换"
+      },
+      "actual": {
+        "level": 3,
+        "board": "916/837/452",
+        "steps": 0,
+        "selected": "",
+        "phase": "play",
+        "rows": [
+          16,
+          18,
+          11
+        ],
+        "columns": [
+          21,
+          9,
+          15
+        ],
+        "hint": "竖",
+        "frame": 185,
+        "focus": "",
+        "sound": true,
+        "title": "竖向交换",
+        "display": {
+          "visible": true,
+          "steps": "步数 0 / 3",
+          "rows": [
+            "16",
+            "18",
+            "11"
+          ],
+          "columns": [
+            "21",
+            "9",
+            "15"
+          ]
+        }
+      },
+      "through": 185,
+      "ok": true
+    },
+    "keys": {
+      "expected": {
+        "phase": "win",
+        "level": 3,
+        "board": "816/357/492",
+        "steps": 3,
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "selected": "",
+        "hint": "",
+        "focus": "H",
+        "sound": true,
+        "title": "三关全胜"
+      },
+      "actual": {
+        "level": 3,
+        "board": "816/357/492",
+        "steps": 3,
+        "selected": "",
+        "phase": "win",
+        "rows": [
+          15,
+          15,
+          15
+        ],
+        "columns": [
+          15,
+          15,
+          15
+        ],
+        "hint": "",
+        "frame": 95,
+        "focus": "H",
+        "sound": true,
+        "title": "三关全胜",
+        "display": {
+          "visible": true,
+          "steps": "步数 3 / 3",
+          "rows": [
+            "15",
+            "15",
+            "15"
+          ],
+          "columns": [
+            "15",
+            "15",
+            "15"
+          ]
+        }
+      },
+      "through": 109,
+      "ok": true
+    }
+  },
+  "arithmetic": {
+    "equal": true,
+    "unequal": false
+  },
+  "oracle": {
+    "count": 216,
+    "winning": [
+      "AD-DE-EH",
+      "AD-GH-DG"
+    ]
+  },
+  "chromium": "160.0.8195.19",
+  "repeat": true
+}

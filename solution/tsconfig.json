@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "none", "strict": true, "noEmitOnError": true,
+    "outFile": "build/game.js", "removeComments": false, "lib": ["ES2022", "DOM"]
+  },
+  "files": ["src/levels.ts","src/rules.ts","src/art.ts","src/draw.ts","src/main.ts"]
+}
